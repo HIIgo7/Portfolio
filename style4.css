@@ -1,0 +1,166 @@
+body, html{
+    padding: 0;
+    margin: 0;
+    background-color: #262620;
+}
+
+@font-face {
+    font-family : Yorkmade;
+    src: url(fonts/Yorkmade\ Demo.otf);
+}
+
+h1{
+    text-align: left;
+    font-family: Yorkmade;
+    font-size: 8vh;
+    margin-bottom: 2%;
+}
+
+.cover{
+    width: 70%;
+    height: 100vh;
+    margin: 0 0 0 15%;
+}
+#text_group > p{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align:justify;
+    font-size: 3.3vh;
+}
+
+#fil{
+    z-index: 10;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    right: 3%;
+    top: 5%;
+    background-color: azure;
+    width: 10vh;
+    height: 10vh;
+    border-radius: 8vh;
+    
+}
+
+#fil img{
+    width: 7vh;
+    height: 7vh;
+    opacity: 70%;
+}
+
+.text_pres{
+    max-width: 65%;
+    margin: 12% auto 8%;
+    color: azure;
+    font-size: 3.3vh;
+    animation: reveal linear ;
+    animation-timeline: view();
+    animation-range-start: cover 0%;
+    animation-range-end: contain 50%;
+}
+.text_pres h3{
+    text-align: left;
+    font-family: Yorkmade;
+    font-size: 8vh;
+    margin-bottom: 2%;
+}
+
+
+
+
+
+#expl{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+
+}
+
+#expl > img{
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+}
+
+#univ{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+}
+
+#univ > img{
+    width: 45%;
+    height: 45%;
+    justify-content: center;
+    margin: 0 2% 0 2%;
+}
+
+#moodboard{
+    width: 25%;
+    position: relative;
+    left: 38%;
+}
+
+@keyframes reveal{
+    from{
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+#chevron_d{
+    color: #262620;
+    background-color: #262620;
+    border-radius: 7vh;
+    width: 20%;
+    height: 15%;
+}
+
+#chevron_g{
+    color: #262620;
+    background-color: #262620;
+    border-radius: 7vh;
+    width: 20%;
+    height: 15%;
+}
+
+#chevron_d2{
+    color: #262620;
+    background-color: #262620;
+    border-radius: 7vh;
+    width: 20%;
+    height: 15%;
+}
+
+#chevron_g2{
+    color: #262620;
+    background-color: #262620;
+    border-radius: 7vh;
+    width: 20%;
+    height: 15%;
+}
+
+.container{
+    margin-bottom: 3%;
+}
+
+@media (max-width: 576px) {
+    .cover{
+
+  width: 100%;
+  height: 80vh;        /* ou 100svh pour mobile */
+  object-fit: cover;    /* garde le ratio et remplit l'écran */
+  object-position: 0% center; /* centre l'image */
+  display: block;
+  margin: 0;
+}
+}
